@@ -25,7 +25,7 @@
     - Books - per player, details
     - Winner (if game is ended)
 
-## 2. Game Action Log (History)
+## 2. Game Action Log / History (Safe)
 
 - Input:
     - GameID
