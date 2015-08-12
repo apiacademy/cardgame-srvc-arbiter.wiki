@@ -25,7 +25,13 @@
     - Books - per player, details
     - Winner (if game is ended)
 
-## 2. Game Action Log / History (Safe)
+## 2. Start Game
+
+## 3. List All Games And Filter by State
+
+## 4. Join A Game
+
+## 5. Game Action Log / History (Safe)
 
 - Input:
     - GameID
