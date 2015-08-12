@@ -5,7 +5,16 @@
   </doc>
 
 	<!-- data points -->
-	<descriptor id = "rankRequested"></descriptor>
+        <descriptor id = "gameID"></descriptor>
+        <descriptor id = "deckID"></descriptor>
+        <descriptor id = "opponentsLastMove"></descriptor>
+        <descriptor id = "opponentsCardCount"></descriptor>
+        <descriptor id = "cardsLeft"></descriptor>
+        <descriptor id = "hands"></descriptor>
+        <descriptor id = "cards"></descriptor>
+        <descriptor id = "books"></descriptor>
+        <descriptor id = "winner"></descriptor>
+	<descriptor id = "cardsRequested"></descriptor>
 	<descriptor id = "cardsLost"></descriptor>
 	<descriptor id = "cardsGained"></descriptor>
 	<descriptor id = "rank"></descriptor>
