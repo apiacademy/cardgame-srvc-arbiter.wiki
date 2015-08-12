@@ -27,9 +27,30 @@
 
 ## 2. Start Game
 
+- Input
+    - Game Label / Human-Friendly Name. One should be generated if none is provided
+    - Player1 Name. [optional]. One will be generated, if none is provided
+- Output
+    - GameID: UUID
+    - Player1_ID: UUID
+
 ## 3. List All Games And Filter by State
 
+- Input
+    - state [optional]
+    - pagination controls [optional]
+- Output
+    - list of:
+        - GameID
+        - GameLabel
+        - State
+
 ## 4. Join A Game
+- Input
+    - GameID
+    - Player2 Name. [optional]. One will be generated, if none is provided
+- Output
+    - Acknowledgement
 
 ## 5. Game Action Log / History (Safe)
 
